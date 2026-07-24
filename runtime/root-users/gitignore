@@ -1,0 +1,7 @@
+*
+!.gitignore
+!Makefile
+!data.csv
+!person_codes.log
+!local_add.log
+!synchronization.log
