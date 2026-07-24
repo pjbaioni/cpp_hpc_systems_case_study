@@ -10,9 +10,11 @@ and its references.
 This repository is a didactic C++ case study. It uses the creation and
 synchronization of standard Unix/Linux user accounts in a small cluster as a
 concrete scenario through which to examine those language and library features.
-The example assumes a particular semicolon-separated CSV input format, text
-encoding, local account conventions, filesystem layout, and other case-specific
-constraints.
+Readers interested in the administrative context may consult Nemeth et al.,
+*Unix and Linux System Administration Handbook*, 5th ed., Addison-Wesley, 2017;
+in particular, §17.4 provides useful background for the scenario considered here.
+The example assumes a particular semicolon-separated CSV input format, text encoding,
+local account conventions, filesystem layout, and other case-specific constraints.
 
 It is not production cluster-management software, an endorsed operational
 procedure, or a recommendation for managing professional infrastructure. Any
@@ -25,7 +27,7 @@ operational context.
 make build
 ```
 
-The project requires a C++23 compiler and a Linux/POSIX environment.
+The project requires a C++23 compiler and a Linux environment.
 
 ## API documentation
 
@@ -80,7 +82,7 @@ can be overridden, for example:
 - RAII and exception-based error handling
 - `std::filesystem` and stream-based file handling
 - Standard-library containers, strings, spans, optional values, regular expressions, and algorithms
-- The boundary between portable C++ and POSIX/Linux process and account-management interfaces
+- The boundary between portable C++ and Linux process and account-management interfaces
 
 ## Further exploration
 
